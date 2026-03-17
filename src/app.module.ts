@@ -4,6 +4,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { CategoriaModule } from './categoria/categoria.module';
 import { Categoria } from './categoria/entities/categoria.entity';
+import { ProdutoModule } from './Produto/produto.module';
 
 @Module({
   imports: [
@@ -18,6 +19,7 @@ import { Categoria } from './categoria/entities/categoria.entity';
       synchronize: true,
     }),
     CategoriaModule,
+    ProdutoModule
   ],
   controllers: [AppController],
   providers: [AppService],
